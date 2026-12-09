@@ -5,8 +5,7 @@ and connect to data tables.
 """
 
 from sqlalchemy import ForeignKey
-from sqlalchemy import Mapped, mapped_column, relationship
-
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 from database import Base
 
 
