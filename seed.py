@@ -146,3 +146,18 @@ PRODUCTSTORES = [
     ProductStore(store_id=2, product_id=23, price=3.90, stock=47),
     ProductStore(store_id=4, product_id=23, price=3.38, stock=73),
 ]
+
+def seed_db(session):
+    """Add the starting rows. Owners and vets first, then pets, then appointments,
+    so every foreign key points at a row that already exists."""
+    session.add_all(STORES)
+    session.flush()
+    session.add_all(DEPARTMENTS)
+    session.flush()
+    session.add_all(PRODUCTS)
+    session.flush()
+    session.add_all(RECIPES)
+    session.flush()
+    session.add_all(INRECIPES)
+    session.add_all(PRODUCTSTORES)
+    session.commit()
