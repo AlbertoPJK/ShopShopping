@@ -3,6 +3,9 @@ The main file that runs the app.
 Run it with: python app.py
 """
 
+from database import init_db, session
+from models import Department
+from seed import seed_db
 
 def show_home_page():
     """Prints the home page header and the two options."""
@@ -41,4 +44,5 @@ def main():
 
 
 if __name__ == "__main__":
+    init_db()
     main()
