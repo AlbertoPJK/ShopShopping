@@ -39,19 +39,19 @@ def show_departments_page(departments):
     print("=" * 40)
     for number, department in enumerate(departments, start=1):
         print(f"{number}. {department.name}")
-    print("B. Back         - return to the home page")
+    print("b. Back         - return to the home page")
     print()
 
 
 def get_department_choice(departments):
     """
-    Asks the user to pick a department number or "B" to go back.
+    Asks the user to pick a department number or "b" to go back.
     If they type anything else, it tells them and asks again.
     Returns the chosen Department, or None if they chose to go back.
     """
     while True:
-        choice = input(f"Enter a department number (1-{len(departments)}) or B to go back: ").strip()
-        if choice.lower() == "b":
+        choice = input(f"Enter a department number (1-{len(departments)}) or 'b' to go back: ").strip()
+        if choice == "b":
             return None
         if choice.isdigit() and 1 <= int(choice) <= len(departments):
             return departments[int(choice) - 1]

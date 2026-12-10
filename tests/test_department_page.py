@@ -18,12 +18,7 @@ def test_back(monkeypatch):
     assert get_department_choice(DEPARTMENTS) is None
 
 
-def test_back_uppercase(monkeypatch):
-    monkeypatch.setattr("builtins.input", lambda _: "B")
-    assert get_department_choice(DEPARTMENTS) is None
-
-
 def test_invalid_then_valid(monkeypatch):
-    answers = iter(["hello", "0", "4", "3"])
+    answers = iter(["hello", "0", "4", "B", "3"])
     monkeypatch.setattr("builtins.input", lambda _: next(answers))
     assert get_department_choice(DEPARTMENTS) is DEPARTMENTS[2]
