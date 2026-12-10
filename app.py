@@ -5,7 +5,6 @@ Run it with: python app.py
 
 from database import init_db, session
 from models import Department
-from seed import seed_db
 
 def show_home_page():
     """Prints the home page header and the two options."""
@@ -37,16 +36,16 @@ def show_departments_page(departments):
     print("=" * 40)
     print("           DEPARTMENTS PAGE")
     print("=" * 40)
-    for number, department in enumerate(departments, start=1):
-        print(f"{number}. {department.name}")
-    print("b. Back         - return to the home page")
+    for i in range(len(departments)):
+        print(f"{i + 1}. {departments[i].name}")
+    print("b. Back - return to the home page")
     print()
 
 
 def get_department_choice(departments):
     """
     Asks the user to pick a department number or "b" to go back.
-    If they type anything else, it tells them and asks again.
+    If they type anything else, it asks again.
     Returns the chosen Department, or None if they chose to go back.
     """
     while True:
@@ -70,14 +69,15 @@ def departments_page():
 
 
 def main():
-    show_home_page()
-    choice = get_home_choice()
+    while True:
+        show_home_page()
+        choice = get_home_choice()
 
-    # Feature #4 (Recipes Page) will replace the first print.
-    if choice == "1":
-        print("Going to Recipes...")
-    else:
-        departments_page()
+        # Feature #4 (Recipes Page) will replace the first print.
+        if choice == "1":
+            print("Going to Recipes...")
+        else:
+            departments_page()
 
 
 if __name__ == "__main__":
