@@ -7,6 +7,7 @@ import textwrap
 
 from database import init_db, session
 from models import Department
+from product_queries import PAGE_SIZE, count_department_products, get_department_products
 from recipe_queries import get_all_recipes, get_cheapest_recipe_totals, get_recipe_shopping_list
 
 PAGE_WIDTH = 72
@@ -65,12 +66,12 @@ def get_department_choice(departments):
 def departments_page():
     """Shows the departments page. Returns when the user goes back."""
     departments = session.query(Department).order_by(Department.id).all()
-    show_departments_page(departments)
-    department = get_department_choice(departments)
-
-    # The ingredients page is out of scope for this feature.
-    if department is not None:
-        print(f"Going to {department.name} ingredients...")
+    while True:
+        show_departments_page(departments)
+        department = get_department_choice(departments)
+        if department is None:
+            return
+        products_page(department)
 
 
 def format_price(amount):
@@ -159,6 +160,67 @@ def show_recipe_page(recipe, items):
     for i in range(len(steps)):
         print(textwrap.fill(steps[i], PAGE_WIDTH, initial_indent=f"{i + 1:>2}. ", subsequent_indent=" " * 4))
     print()
+
+
+def format_product_entry(number, entry):
+    """A numbered product, then each store that sells it with its price and availability."""
+    lines = [f"{number:>3}. {short_name(entry.name)}"]
+    for listing in entry.listings:
+        availability = f"{listing.stock:>3} in stock" if listing.in_stock else "Out of stock"
+        lines.append(dotted_line(listing.store_name, f"{format_price(listing.price):>7}  {availability}", indent=6))
+    if not entry.listings:
+        lines.append("      Not sold at any store")
+    return "\n".join(lines)
+
+
+def show_products_page(department, entries, page, total_pages, first_number, total):
+    """Prints the products page header and one page of products with their store prices."""
+    print()
+    print("=" * PAGE_WIDTH)
+    print(f"{department.name.upper()} PRODUCTS".center(PAGE_WIDTH))
+    print(f"Page {page + 1} of {total_pages} - {total} products, A to Z".center(PAGE_WIDTH))
+    print("=" * PAGE_WIDTH)
+    for i in range(len(entries)):
+        print(format_product_entry(first_number + i, entries[i]))
+        print()
+    if page < total_pages - 1:
+        print("n. Next 10")
+    if page > 0:
+        print("p. Previous 10")
+    print("b. Back - return to the departments page")
+    print()
+
+
+def get_products_choice(page, total_pages):
+    """
+    Asks the user for "n" (next page), "p" (previous page) or "b" (back).
+    Only the options shown on the page are accepted; anything else asks again.
+    Returns "n", "p" or "b".
+    """
+    valid = ["b"]
+    if page > 0:
+        valid.append("p")
+    if page < total_pages - 1:
+        valid.append("n")
+    while True:
+        choice = input(f"Enter {', '.join(sorted(valid))}: ").strip().lower()
+        if choice in valid:
+            return choice
+        print(f'"{choice}" is not an option. Please try again.')
+
+
+def products_page(department):
+    """Shows a department's products 10 at a time until the user goes back to departments."""
+    total = count_department_products(session, department.id)
+    total_pages = max(1, -(-total // PAGE_SIZE))
+    page = 0
+    while True:
+        entries = get_department_products(session, department.id, page)
+        show_products_page(department, entries, page, total_pages, page * PAGE_SIZE + 1, total)
+        choice = get_products_choice(page, total_pages)
+        if choice == "b":
+            return
+        page += 1 if choice == "n" else -1
 
 
 def recipes_page():
