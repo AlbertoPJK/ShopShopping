@@ -3,8 +3,13 @@ The main file that runs the app.
 Run it with: python app.py
 """
 
+import textwrap
+
 from database import init_db, session
 from models import Department
+from recipe_queries import get_all_recipes, get_cheapest_recipe_totals, get_recipe_shopping_list
+
+PAGE_WIDTH = 72
 
 def show_home_page():
     """Prints the home page header and the two options."""
@@ -68,14 +73,114 @@ def departments_page():
         print(f"Going to {department.name} ingredients...")
 
 
+def format_price(amount):
+    """Formats a number as dollars, e.g. 4.5 -> "$4.50"."""
+    return f"${amount:,.2f}"
+
+
+def short_name(product_name):
+    """Drops the package size from a product name: "Lemon Juice (15 oz)" -> "Lemon Juice"."""
+    return product_name.split(" (")[0]
+
+
+def dotted_line(left, right, indent=0):
+    """Joins two pieces of text with a row of dots so the right side lines up at PAGE_WIDTH."""
+    left = " " * indent + left + " "
+    right = " " + right
+    return left + "." * max(3, PAGE_WIDTH - len(left) - len(right)) + right
+
+
+def wrap(text, indent):
+    """Wraps text to the page width, indenting every line."""
+    pad = " " * indent
+    return textwrap.fill(text, PAGE_WIDTH, initial_indent=pad, subsequent_indent=pad)
+
+
+def format_recipe_entry(number, recipe, total):
+    """The numbered recipe name with its cheapest total, and its description underneath."""
+    title = dotted_line(f"{number:>2}. {recipe.name}", format_price(total))
+    return title + "\n" + wrap(recipe.description, 6)
+
+
+def format_shopping_item(number, item):
+    """An ingredient with its measurement, then the cheapest store and price underneath."""
+    first = f"{number:>2}. {short_name(item.product_name)} - {item.measurement}"
+    second = dotted_line(f"Buy at {item.store_name}", format_price(item.cost), indent=6)
+    return first + "\n" + second
+
+
+def show_recipes_page(recipes, totals):
+    """Prints the recipes page header and every recipe with its cheapest total."""
+    print()
+    print("=" * PAGE_WIDTH)
+    print("RECIPES".center(PAGE_WIDTH))
+    print("Prices are the cheapest total, buying each ingredient where it costs least".center(PAGE_WIDTH))
+    print("=" * PAGE_WIDTH)
+    for i in range(len(recipes)):
+        print(format_recipe_entry(i + 1, recipes[i], totals.get(recipes[i].id, 0)))
+        print()
+    print("b. Back - return to the home page")
+    print()
+
+
+def get_recipe_choice(recipes):
+    """
+    Asks the user to pick a recipe number or "b" to go back.
+    If they type anything else, it asks again.
+    Returns the chosen Recipe, or None if they chose to go back.
+    """
+    while True:
+        choice = input(f"Enter a recipe number (1-{len(recipes)}) or 'b' to go back: ").strip()
+        if choice == "b":
+            return None
+        if choice.isdigit() and 1 <= int(choice) <= len(recipes):
+            return recipes[int(choice) - 1]
+        print(f'"{choice}" is not an option. Please try again.')
+
+
+def show_recipe_page(recipe, items):
+    """Prints one recipe: its ingredients with where to buy each one, the total, and the steps."""
+    print()
+    print("=" * PAGE_WIDTH)
+    print(recipe.name.upper().center(PAGE_WIDTH))
+    print("=" * PAGE_WIDTH)
+    print(wrap(recipe.description, 2))
+    print()
+    print("INGREDIENTS")
+    print("-" * PAGE_WIDTH)
+    for i in range(len(items)):
+        print(format_shopping_item(i + 1, items[i]))
+    print("-" * PAGE_WIDTH)
+    print(dotted_line("Cheapest total", format_price(sum(item.cost for item in items)), indent=2))
+    print()
+    print("HOW TO MAKE IT")
+    print("-" * PAGE_WIDTH)
+    steps = recipe.steps.splitlines()
+    for i in range(len(steps)):
+        print(textwrap.fill(steps[i], PAGE_WIDTH, initial_indent=f"{i + 1:>2}. ", subsequent_indent=" " * 4))
+    print()
+
+
+def recipes_page():
+    """Shows the recipes page and opens recipes until the user goes back home."""
+    recipes = get_all_recipes(session)
+    totals = get_cheapest_recipe_totals(session)
+    while True:
+        show_recipes_page(recipes, totals)
+        recipe = get_recipe_choice(recipes)
+        if recipe is None:
+            return
+        show_recipe_page(recipe, get_recipe_shopping_list(session, recipe.id))
+        input("Press Enter to go back to the recipes...")
+
+
 def main():
     while True:
         show_home_page()
         choice = get_home_choice()
 
-        # Feature #4 (Recipes Page) will replace the first print.
         if choice == "1":
-            print("Going to Recipes...")
+            recipes_page()
         else:
             departments_page()
 

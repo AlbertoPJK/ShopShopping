@@ -1,0 +1,1001 @@
+id,name,department_id,typical_price,specialty
+1,Apple,1,0.99,0
+2,Bunch of Bananas,1,1.49,0
+3,Head of Lettuce,1,1.79,0
+4,Pork Sausage,2,6.49,0
+5,Beef Patties,2,6.99,0
+6,Smoked Salmon,2,8.99,0
+7,Whole Grain Bread,3,3.99,0
+8,Hamburger Bun,3,3.29,0
+9,Bagel,3,3.29,0
+10,Whole Milk,4,3.49,0
+11,Gouda Cheese,4,4.99,0
+12,Large Eggs,4,2.99,0
+13,Cream Cheese,4,2.79,0
+14,Peanut Butter,5,4.29,0
+15,Raspberry Preserves,5,4.29,0
+16,Crackers,3,2.99,0
+17,Fusilli Pasta,3,2.09,0
+18,Mixed Seafood,6,9.99,0
+19,Frozen Pizza,6,7.49,0
+20,Vanilla Ice Cream,6,4.79,0
+21,Basil Pesto,7,4.99,0
+22,Ketchup,7,2.89,0
+23,Mayonnaise,7,3.79,0
+24,Granny Smith Apple,1,1.29,0
+25,Honeycrisp Apple,1,1.79,0
+26,Fuji Apple,1,1.19,0
+27,Pink Lady Apple,1,1.49,0
+28,Bartlett Pear,1,1.29,0
+29,Bosc Pear,1,1.39,0
+30,Asian Pear,1,2.49,1
+31,Navel Orange,1,1.09,0
+32,Blood Orange,1,1.49,1
+33,Cara Cara Orange,1,1.39,0
+34,Clementines (3 lb Bag),1,5.49,0
+35,Lemon,1,0.79,0
+36,Lime,1,0.49,0
+37,Meyer Lemon,1,1.29,1
+38,Key Limes (1 lb Bag),1,3.99,1
+39,Grapefruit,1,1.49,0
+40,Red Seedless Grapes (per lb),1,2.99,0
+41,Green Seedless Grapes (per lb),1,2.99,0
+42,Strawberries (1 lb),1,3.99,0
+43,Blueberries (6 oz),1,3.49,0
+44,Raspberries (6 oz),1,3.99,0
+45,Blackberries (6 oz),1,3.49,0
+46,Cherries (per lb),1,5.99,0
+47,Watermelon,1,6.99,0
+48,Cantaloupe,1,3.49,0
+49,Honeydew Melon,1,3.99,0
+50,Pineapple,1,3.49,0
+51,Mango,1,1.49,0
+52,Papaya,1,3.99,0
+53,Kiwi,1,0.69,0
+54,Peach,1,1.29,0
+55,Nectarine,1,1.29,0
+56,Plum,1,0.99,0
+57,Pomegranate,1,2.99,0
+58,Avocado,1,1.49,0
+59,Coconut,1,2.99,0
+60,Fresh Figs (8 oz),1,5.99,1
+61,Dragon Fruit,1,4.99,1
+62,Passion Fruit,1,1.99,1
+63,Persimmon,1,1.49,1
+64,Lychee (per lb),1,6.99,1
+65,Cranberries (12 oz),1,2.99,0
+66,Plantain,1,0.79,0
+67,Guava,1,1.49,1
+68,Rhubarb (per lb),1,4.49,1
+69,Yellow Onion,1,0.99,0
+70,Red Onion,1,1.19,0
+71,White Onion,1,1.09,0
+72,Sweet Onion,1,1.29,0
+73,Shallots (8 oz),1,2.99,0
+74,Green Onions (Bunch),1,0.99,0
+75,Leeks,1,2.49,0
+76,Garlic Bulb,1,0.69,0
+77,Peeled Garlic Cloves (6 oz),1,3.49,0
+78,Fresh Ginger Root (per lb),1,3.99,0
+79,Russet Potatoes (5 lb Bag),1,4.49,0
+80,Yukon Gold Potatoes (3 lb Bag),1,4.29,0
+81,Red Potatoes (3 lb Bag),1,3.99,0
+82,Baby Potatoes (1.5 lb),1,3.99,0
+83,Fingerling Potatoes (1.5 lb),1,4.49,1
+84,Sweet Potato,1,1.29,0
+85,Yuca Root (per lb),1,1.99,1
+86,Carrots (2 lb Bag),1,1.99,0
+87,Rainbow Carrots (1 lb),1,2.99,1
+88,Baby Carrots (1 lb),1,1.79,0
+89,Shredded Carrots (10 oz),1,1.99,0
+90,Celery,1,1.99,0
+91,Broccoli Crown,1,1.99,0
+92,Broccolini,1,3.49,1
+93,Cauliflower,1,3.49,0
+94,Riced Cauliflower (12 oz),1,3.49,0
+95,Brussels Sprouts (1 lb),1,3.99,0
+96,Green Cabbage,1,1.99,0
+97,Red Cabbage,1,2.49,0
+98,Napa Cabbage,1,2.99,0
+99,Coleslaw Mix (14 oz),1,2.49,0
+100,Bok Choy,1,1.99,0
+101,Baby Bok Choy (1 lb),1,2.99,0
+102,Kale (Bunch),1,1.99,0
+103,Lacinato Kale (Bunch),1,2.49,0
+104,Baby Spinach (5 oz),1,3.49,0
+105,Arugula (5 oz),1,3.49,0
+106,Spring Mix (5 oz),1,3.99,0
+107,Romaine Hearts (3 ct),1,3.49,0
+108,Butter Lettuce,1,2.49,0
+109,Swiss Chard (Bunch),1,2.49,0
+110,Collard Greens (Bunch),1,1.99,0
+111,Watercress (Bunch),1,2.49,1
+112,Endive,1,1.99,1
+113,Radicchio,1,2.49,1
+114,Green Beans (1 lb),1,2.49,0
+115,Haricots Verts (8 oz),1,3.49,1
+116,Snap Peas (8 oz),1,3.29,0
+117,Snow Peas (8 oz),1,3.29,0
+118,Asparagus (1 lb),1,3.99,0
+119,Zucchini,1,0.99,0
+120,Yellow Squash,1,0.99,0
+121,Butternut Squash,1,3.49,0
+122,Butternut Squash Cubes (20 oz),1,4.99,0
+123,Acorn Squash,1,1.99,0
+124,Spaghetti Squash,1,3.49,0
+125,Eggplant,1,1.79,0
+126,Japanese Eggplant,1,1.49,1
+127,Cucumber,1,0.79,0
+128,English Cucumber,1,1.49,0
+129,Persian Cucumbers (1 lb),1,3.49,0
+130,Roma Tomatoes (per lb),1,1.49,0
+131,Beefsteak Tomato,1,1.29,0
+132,Cherry Tomatoes (1 pint),1,2.99,0
+133,Grape Tomatoes (1 pint),1,2.99,0
+134,Heirloom Tomatoes (per lb),1,4.99,1
+135,Tomatoes on the Vine (per lb),1,2.49,0
+136,Tomatillos (per lb),1,1.99,0
+137,Green Bell Pepper,1,0.99,0
+138,Red Bell Pepper,1,1.49,0
+139,Yellow Bell Pepper,1,1.49,0
+140,Orange Bell Pepper,1,1.49,0
+141,Mini Sweet Peppers (1 lb),1,3.99,0
+142,Jalapeno Peppers (per lb),1,1.49,0
+143,Serrano Peppers (per lb),1,2.49,0
+144,Poblano Pepper,1,0.69,0
+145,Anaheim Pepper,1,0.59,0
+146,Habanero Peppers (per lb),1,3.99,1
+147,Thai Chilies (2 oz),1,1.99,1
+148,Shishito Peppers (6 oz),1,3.49,1
+149,Corn on the Cob,1,0.69,0
+150,White Mushrooms (8 oz),1,2.29,0
+151,Cremini Mushrooms (8 oz),1,2.49,0
+152,Portobello Mushroom Caps (2 ct),1,3.99,0
+153,Shiitake Mushrooms (3.5 oz),1,3.49,0
+154,Oyster Mushrooms (4 oz),1,3.99,1
+155,Chanterelle Mushrooms (4 oz),1,9.99,1
+156,Enoki Mushrooms (7 oz),1,1.99,1
+157,Beets (Bunch),1,2.99,0
+158,Radishes (Bunch),1,1.29,0
+159,Parsnips (1 lb),1,2.49,0
+160,Celery Root,1,2.99,1
+161,Fennel Bulb,1,2.49,0
+162,Artichoke,1,2.49,0
+163,Okra (per lb),1,2.99,0
+164,Jicama,1,1.49,0
+165,Daikon Radish,1,1.99,0
+166,Bean Sprouts (12 oz),1,1.99,0
+167,Fresh Cilantro (Bunch),1,0.99,0
+168,Fresh Flat-Leaf Parsley (Bunch),1,1.29,0
+169,Fresh Basil (0.75 oz),1,2.49,0
+170,Fresh Mint (0.75 oz),1,2.29,0
+171,Fresh Rosemary (0.75 oz),1,2.29,0
+172,Fresh Thyme (0.75 oz),1,2.29,0
+173,Fresh Dill (0.75 oz),1,2.29,0
+174,Fresh Sage (0.75 oz),1,2.29,0
+175,Fresh Oregano (0.75 oz),1,2.29,0
+176,Fresh Chives (0.75 oz),1,2.29,0
+177,Fresh Tarragon (0.75 oz),1,2.79,1
+178,Lemongrass (2 Stalks),1,1.99,1
+179,Thai Basil (Bunch),1,2.49,1
+180,Makrut Lime Leaves (0.5 oz),1,3.99,1
+181,Fresh Turmeric Root (4 oz),1,2.99,1
+182,Microgreens (2 oz),1,4.49,1
+183,Firm Tofu (14 oz),1,2.29,0
+184,Extra-Firm Tofu (14 oz),1,2.49,0
+185,Silken Tofu (16 oz),1,2.29,0
+186,Boneless Skinless Chicken Breasts (per lb),2,4.99,0
+187,Boneless Skinless Chicken Thighs (per lb),2,3.99,0
+188,Bone-In Chicken Thighs (per lb),2,2.49,0
+189,Chicken Drumsticks (per lb),2,1.99,0
+190,Chicken Wings (per lb),2,3.99,0
+191,Chicken Tenderloins (per lb),2,5.49,0
+192,Whole Chicken,2,9.99,0
+193,Organic Whole Chicken,2,16.99,1
+194,Ground Chicken (1 lb),2,4.99,0
+195,Rotisserie Chicken,2,6.99,0
+196,Cornish Game Hens (2 ct),2,9.99,1
+197,Ground Turkey (1 lb),2,4.99,0
+198,Turkey Breast (per lb),2,5.99,0
+199,Turkey Bacon (12 oz),2,4.49,0
+200,Duck Breast (per lb),2,14.99,1
+201,Ground Beef 80/20 (1 lb),2,5.49,0
+202,Lean Ground Beef 90/10 (1 lb),2,6.99,0
+203,Grass-Fed Ground Beef (1 lb),2,8.99,1
+204,Ribeye Steak (per lb),2,14.99,0
+205,New York Strip Steak (per lb),2,13.99,0
+206,Filet Mignon (per lb),2,24.99,1
+207,Top Sirloin Steak (per lb),2,9.99,0
+208,Flank Steak (per lb),2,10.99,0
+209,Skirt Steak (per lb),2,11.99,0
+210,Flat Iron Steak (per lb),2,10.49,0
+211,Beef Chuck Roast (per lb),2,7.49,0
+212,Beef Brisket (per lb),2,6.99,0
+213,Beef Short Ribs (per lb),2,9.99,0
+214,Beef Stew Meat (per lb),2,7.99,0
+215,Tri-Tip Roast (per lb),2,8.99,0
+216,Prime Rib Roast (per lb),2,17.99,1
+217,Oxtail (per lb),2,9.99,1
+218,Thinly Sliced Beef (per lb),2,9.49,0
+219,Beef Tenderloin Roast (per lb),2,22.99,1
+220,Wagyu Ground Beef (1 lb),2,14.99,1
+221,Hot Dogs (8 ct),2,4.49,0
+222,Pork Tenderloin (per lb),2,4.49,0
+223,Bone-In Pork Chops (per lb),2,3.99,0
+224,Boneless Pork Chops (per lb),2,4.49,0
+225,Pork Shoulder (per lb),2,2.99,0
+226,Pork Belly (per lb),2,5.99,0
+227,Baby Back Ribs (per lb),2,5.49,0
+228,St. Louis Spare Ribs (per lb),2,4.49,0
+229,Ground Pork (1 lb),2,4.29,0
+230,Thick-Cut Bacon (12 oz),2,6.99,0
+231,Applewood Smoked Bacon (12 oz),2,6.49,0
+232,Pancetta (4 oz),2,4.99,1
+233,Guanciale (8 oz),2,8.99,1
+234,Prosciutto (3 oz),2,5.99,0
+235,Ham Steak,2,5.49,0
+236,Sweet Italian Sausage (1 lb),2,5.49,0
+237,Hot Italian Sausage (1 lb),2,5.49,0
+238,Mexican Chorizo (10 oz),2,3.49,0
+239,Spanish Chorizo (6 oz),2,6.99,1
+240,Andouille Sausage (12 oz),2,5.99,0
+241,Kielbasa (14 oz),2,4.99,0
+242,Bratwurst (5 ct),2,5.99,0
+243,Breakfast Sausage Links (12 oz),2,4.49,0
+244,Chicken Apple Sausage (12 oz),2,5.99,0
+245,Chinese Sausage (12 oz),2,6.99,1
+246,Ground Lamb (1 lb),2,8.99,0
+247,Lamb Chops (per lb),2,15.99,1
+248,Rack of Lamb (per lb),2,19.99,1
+249,Lamb Shoulder (per lb),2,9.99,0
+250,Lamb Shanks (per lb),2,10.99,1
+251,Veal Cutlets (per lb),2,15.99,1
+252,Ground Bison (1 lb),2,10.99,1
+253,Sliced Turkey Breast (per lb),2,9.99,0
+254,Sliced Black Forest Ham (per lb),2,8.99,0
+255,Genoa Salami (per lb),2,10.99,0
+256,Pepperoni (6 oz),2,3.99,0
+257,Sliced Roast Beef (per lb),2,11.99,0
+258,Soppressata (4 oz),2,6.99,1
+259,Mortadella (per lb),2,11.99,1
+260,Atlantic Salmon Fillet (per lb),2,10.99,0
+261,Wild Sockeye Salmon Fillet (per lb),2,15.99,1
+262,Cod Fillet (per lb),2,9.99,0
+263,Halibut Fillet (per lb),2,24.99,1
+264,Tilapia Fillet (per lb),2,6.99,0
+265,Mahi Mahi Fillet (per lb),2,12.99,0
+266,Ahi Tuna Steak (per lb),2,19.99,1
+267,Swordfish Steak (per lb),2,17.99,1
+268,Chilean Sea Bass Fillet (per lb),2,21.99,1
+269,Rainbow Trout Fillet (per lb),2,9.99,0
+270,Catfish Fillet (per lb),2,7.99,0
+271,Large Shrimp (per lb),2,11.99,0
+272,Jumbo Shrimp (per lb),2,14.99,0
+273,Sea Scallops (per lb),2,24.99,1
+274,Bay Scallops (per lb),2,14.99,0
+275,Mussels (2 lb Bag),2,7.99,0
+276,Littleneck Clams (per lb),2,7.99,0
+277,Lobster Tails (2 ct),2,24.99,1
+278,King Crab Legs (per lb),2,39.99,1
+279,Lump Crab Meat (8 oz),2,16.99,1
+280,Calamari (per lb),2,8.99,0
+281,Oysters (Dozen),2,19.99,1
+282,Octopus (per lb),2,15.99,1
+283,White Sandwich Bread,3,2.99,0
+284,Sourdough Loaf,3,4.99,0
+285,French Baguette,3,2.99,0
+286,Ciabatta Loaf,3,3.99,0
+287,Rye Bread,3,4.29,0
+288,Multigrain Bread,3,4.29,0
+289,Brioche Loaf,3,5.49,0
+290,Brioche Burger Buns (4 ct),3,4.49,0
+291,Hot Dog Buns (8 ct),3,2.99,0
+292,Hoagie Rolls (6 ct),3,3.99,0
+293,Dinner Rolls (12 ct),3,3.99,0
+294,English Muffins (6 ct),3,3.49,0
+295,Croissants (4 ct),3,5.99,0
+296,Focaccia,3,5.99,1
+297,Challah,3,6.49,1
+298,Pita Bread (6 ct),3,2.99,0
+299,Naan (2 ct),3,3.49,0
+300,Lavash Bread,3,3.99,1
+301,Pizza Dough (1 lb),3,3.49,0
+302,Flour Tortillas (10 ct),3,3.29,0
+303,Corn Tortillas (30 ct),3,2.99,0
+304,Whole Wheat Tortillas (8 ct),3,3.49,0
+305,Taco Shells (12 ct),3,2.49,0
+306,Tostada Shells (10 ct),3,2.99,0
+307,Panko Breadcrumbs (8 oz),3,2.79,0
+308,Italian Breadcrumbs (15 oz),3,2.49,0
+309,Croutons (5 oz),3,2.49,0
+310,Spaghetti (1 lb),3,1.79,0
+311,Penne (1 lb),3,1.79,0
+312,Rigatoni (1 lb),3,1.99,0
+313,Linguine (1 lb),3,1.79,0
+314,Fettuccine (1 lb),3,1.79,0
+315,Angel Hair (1 lb),3,1.79,0
+316,Farfalle (1 lb),3,1.99,0
+317,Elbow Macaroni (1 lb),3,1.59,0
+318,Medium Shells (1 lb),3,1.99,0
+319,Jumbo Pasta Shells (12 oz),3,2.79,0
+320,Ditalini (1 lb),3,1.99,0
+321,Orzo (1 lb),3,2.29,0
+322,Lasagna Noodles (1 lb),3,2.49,0
+323,Egg Noodles (12 oz),3,2.49,0
+324,Whole Wheat Spaghetti (1 lb),3,2.29,0
+325,Gluten-Free Penne (12 oz),3,3.49,0
+326,Orecchiette (1 lb),3,3.49,1
+327,Pappardelle (8.8 oz),3,4.99,1
+328,Bucatini (1 lb),3,3.49,1
+329,Fresh Cheese Tortellini (9 oz),3,4.99,0
+330,Fresh Fettuccine (9 oz),3,3.99,0
+331,Potato Gnocchi (1 lb),3,3.49,0
+332,Couscous (10 oz),3,2.99,0
+333,Pearl Couscous (8 oz),3,3.29,0
+334,Long Grain White Rice (2 lb),3,2.99,0
+335,Jasmine Rice (2 lb),3,4.49,0
+336,Basmati Rice (2 lb),3,4.99,0
+337,Brown Rice (2 lb),3,3.29,0
+338,Arborio Rice (1 lb),3,3.99,0
+339,Sushi Rice (2 lb),3,5.49,0
+340,Wild Rice (8 oz),3,4.99,1
+341,Black Forbidden Rice (1 lb),3,5.49,1
+342,Quinoa (12 oz),3,4.49,0
+343,Red Quinoa (12 oz),3,4.99,1
+344,Farro (1 lb),3,4.49,1
+345,Pearl Barley (1 lb),3,2.49,0
+346,Bulgur Wheat (1 lb),3,2.99,0
+347,Freekeh (8 oz),3,4.99,1
+348,Millet (1 lb),3,3.49,1
+349,Buckwheat Groats (1 lb),3,4.29,1
+350,Polenta (1 lb),3,3.29,0
+351,Yellow Grits (24 oz),3,2.99,0
+352,Old-Fashioned Rolled Oats (42 oz),3,4.99,0
+353,Steel-Cut Oats (24 oz),3,4.49,0
+354,Quick Oats (18 oz),3,3.29,0
+355,Granola (12 oz),3,4.49,0
+356,Muesli (16 oz),3,5.49,1
+357,Corn Flakes (12 oz),3,3.99,0
+358,Toasted Oat Cereal (12 oz),3,4.29,0
+359,Bran Flakes (16 oz),3,3.99,0
+360,Pancake Mix (32 oz),3,3.49,0
+361,Rice Cakes (4.5 oz),3,2.99,0
+362,Graham Crackers (14.4 oz),3,3.99,0
+363,Saltine Crackers (16 oz),3,3.29,0
+364,Water Crackers (4.4 oz),3,2.99,0
+365,Hawaiian Sweet Rolls (12 ct),3,4.49,0
+366,Pumpernickel Bread,3,4.49,0
+367,Cinnamon Raisin Bread,3,4.29,0
+368,Gluten-Free Sandwich Bread,3,5.99,0
+369,Ziti (1 lb),3,1.79,0
+370,Cavatappi (1 lb),3,2.29,0
+371,Manicotti Shells (8 oz),3,2.49,0
+372,2% Reduced Fat Milk (1 gal),4,3.69,0
+373,Skim Milk (1 gal),4,3.49,0
+374,Organic Whole Milk (Half Gal),4,4.99,0
+375,Lactose-Free Milk (Half Gal),4,4.29,0
+376,Chocolate Milk (Half Gal),4,3.49,0
+377,Buttermilk (Quart),4,2.49,0
+378,Heavy Whipping Cream (Pint),4,4.29,0
+379,Half and Half (Pint),4,2.49,0
+380,Almond Milk (Half Gal),4,3.49,0
+381,Oat Milk (Half Gal),4,4.49,0
+382,Soy Milk (Half Gal),4,3.49,0
+383,Unsalted Butter (1 lb),4,4.99,0
+384,Salted Butter (1 lb),4,4.99,0
+385,European-Style Butter (8 oz),4,4.49,1
+386,Cultured Butter (8 oz),4,5.99,1
+387,Ghee (13 oz),4,8.99,0
+388,Plant-Based Butter (15 oz),4,5.49,0
+389,Sour Cream (16 oz),4,2.49,0
+390,Creme Fraiche (8 oz),4,4.99,1
+391,Mascarpone (8 oz),4,4.99,0
+392,Ricotta Cheese (15 oz),4,3.99,0
+393,Cottage Cheese (16 oz),4,3.49,0
+394,Plain Greek Yogurt (32 oz),4,5.99,0
+395,Vanilla Greek Yogurt (32 oz),4,5.99,0
+396,Plain Whole Milk Yogurt (32 oz),4,3.99,0
+397,Icelandic Skyr (5.3 oz),4,1.99,1
+398,Kefir (32 oz),4,4.49,0
+399,Whipped Cream (13 oz Can),4,3.49,0
+400,Organic Brown Eggs (12 ct),4,5.99,0
+401,Pasture-Raised Eggs (12 ct),4,7.49,1
+402,Extra Large Eggs (18 ct),4,4.99,0
+403,Liquid Egg Whites (16 oz),4,3.99,0
+404,Duck Eggs (6 ct),4,6.99,1
+405,Sharp Cheddar Cheese (8 oz),4,3.49,0
+406,Mild Cheddar Cheese (8 oz),4,3.29,0
+407,White Cheddar Cheese (8 oz),4,3.99,0
+408,Aged White Cheddar (7 oz),4,5.99,1
+409,Monterey Jack Cheese (8 oz),4,3.29,0
+410,Pepper Jack Cheese (8 oz),4,3.49,0
+411,Colby Jack Cheese (8 oz),4,3.29,0
+412,Low-Moisture Mozzarella (16 oz),4,4.99,0
+413,Fresh Mozzarella (8 oz),4,4.49,0
+414,Burrata (8 oz),4,6.99,1
+415,Shredded Mozzarella (8 oz),4,3.29,0
+416,Shredded Mexican Blend Cheese (8 oz),4,3.29,0
+417,Shredded Cheddar Cheese (8 oz),4,3.29,0
+418,Parmigiano-Reggiano (8 oz),4,9.99,1
+419,Grated Parmesan (8 oz),4,4.99,0
+420,Pecorino Romano (8 oz),4,7.49,0
+421,Asiago Cheese (6 oz),4,4.99,0
+422,Sliced Provolone (8 oz),4,3.99,0
+423,Sliced Swiss Cheese (8 oz),4,4.29,0
+424,Sliced Muenster (8 oz),4,3.99,0
+425,American Cheese Singles (16 ct),4,3.49,0
+426,Gruyere (6 oz),4,8.99,1
+427,Brie (8 oz),4,6.99,0
+428,Camembert (8 oz),4,7.49,1
+429,Goat Cheese (4 oz),4,3.99,0
+430,Feta Cheese (6 oz),4,4.29,0
+431,Blue Cheese Crumbles (5 oz),4,4.49,0
+432,Gorgonzola (5 oz),4,5.49,0
+433,Manchego (6 oz),4,7.99,1
+434,Havarti (8 oz),4,4.99,0
+435,Smoked Gouda (7 oz),4,5.49,0
+436,Halloumi (8 oz),4,6.99,1
+437,Paneer (12 oz),4,5.99,1
+438,Queso Fresco (10 oz),4,3.99,0
+439,Cotija Cheese (10 oz),4,4.49,0
+440,Oaxaca Cheese (10 oz),4,4.99,1
+441,Fontina (8 oz),4,6.49,1
+442,Taleggio (7 oz),4,9.49,1
+443,Stilton (5 oz),4,7.99,1
+444,Comte (7 oz),4,10.99,1
+445,String Cheese (12 ct),4,4.99,0
+446,Vegan Cheddar Shreds (8 oz),4,4.99,1
+447,Shredded Parmesan (5 oz),4,3.99,0
+448,Whipped Cream Cheese (8 oz),4,3.29,0
+449,Vanilla Yogurt (32 oz),4,3.99,0
+450,Coffee Creamer (32 oz),4,4.49,0
+451,Sliced Cheddar Cheese (8 oz),4,3.49,0
+452,Extra Virgin Olive Oil (500 ml),5,8.99,0
+453,Light Olive Oil (1 L),5,10.99,0
+454,Vegetable Oil (48 oz),5,4.49,0
+455,Canola Oil (48 oz),5,4.49,0
+456,Avocado Oil (500 ml),5,8.49,0
+457,Coconut Oil (14 oz),5,6.99,0
+458,Toasted Sesame Oil (5 oz),5,3.99,0
+459,Peanut Oil (24 oz),5,4.99,0
+460,Grapeseed Oil (16 oz),5,6.49,0
+461,Truffle Oil (8 oz),5,14.99,1
+462,Cooking Spray (6 oz),5,3.29,0
+463,Balsamic Vinegar (16 oz),5,4.99,0
+464,Aged Balsamic Vinegar (8.5 oz),5,14.99,1
+465,Red Wine Vinegar (16 oz),5,2.99,0
+466,White Wine Vinegar (16 oz),5,2.99,0
+467,Apple Cider Vinegar (32 oz),5,3.49,0
+468,Rice Vinegar (12 oz),5,2.79,0
+469,Distilled White Vinegar (32 oz),5,1.49,0
+470,Sherry Vinegar (12.7 oz),5,6.99,1
+471,Diced Tomatoes (14.5 oz),5,1.29,0
+472,Fire-Roasted Diced Tomatoes (14.5 oz),5,1.69,0
+473,Crushed Tomatoes (28 oz),5,2.29,0
+474,Whole Peeled Tomatoes (28 oz),5,2.29,0
+475,San Marzano Tomatoes (28 oz),5,4.99,1
+476,Tomato Paste (6 oz),5,0.99,0
+477,Tomato Sauce (15 oz),5,1.19,0
+478,Black Beans (15 oz),5,1.09,0
+479,Pinto Beans (15 oz),5,1.09,0
+480,Kidney Beans (15 oz),5,1.09,0
+481,Cannellini Beans (15 oz),5,1.49,0
+482,Chickpeas (15 oz),5,1.19,0
+483,Great Northern Beans (15 oz),5,1.19,0
+484,Refried Beans (16 oz),5,1.79,0
+485,Baked Beans (16 oz),5,1.99,0
+486,Sweet Corn (15 oz),5,1.09,0
+487,Green Lentils (1 lb),5,1.99,0
+488,Red Lentils (1 lb),5,2.49,0
+489,French Green Lentils (1 lb),5,3.99,1
+490,Dried Black Beans (1 lb),5,1.79,0
+491,Split Peas (1 lb),5,1.49,0
+492,Coconut Milk (13.5 oz),5,2.49,0
+493,Coconut Cream (13.5 oz),5,2.99,0
+494,Pumpkin Puree (15 oz),5,2.29,0
+495,Chunk Light Tuna (5 oz),5,1.29,0
+496,Albacore Tuna (5 oz),5,1.99,0
+497,Canned Salmon (6 oz),5,3.99,0
+498,Anchovy Fillets (2 oz),5,2.99,0
+499,Sardines (3.75 oz),5,2.49,0
+500,Chipotle Peppers in Adobo (7 oz),5,2.29,0
+501,Diced Green Chiles (4 oz),5,1.49,0
+502,Artichoke Hearts (14 oz),5,3.49,0
+503,Roasted Red Peppers (12 oz),5,3.29,0
+504,Sun-Dried Tomatoes (8.5 oz),5,4.99,0
+505,Kalamata Olives (6 oz),5,4.49,0
+506,Black Olives (6 oz),5,1.99,0
+507,Castelvetrano Olives (6 oz),5,5.49,1
+508,Capers (3.5 oz),5,2.99,0
+509,Hearts of Palm (14 oz),5,3.99,1
+510,Water Chestnuts (8 oz),5,1.79,0
+511,Bamboo Shoots (8 oz),5,1.79,0
+512,Chicken Broth (32 oz),5,2.49,0
+513,Low-Sodium Chicken Broth (32 oz),5,2.69,0
+514,Beef Broth (32 oz),5,2.49,0
+515,Vegetable Broth (32 oz),5,2.49,0
+516,Bone Broth (32 oz),5,5.99,1
+517,Seafood Stock (32 oz),5,4.99,1
+518,Chicken Bouillon Base (8 oz),5,5.49,0
+519,Tomato Soup (10.75 oz),5,1.29,0
+520,Cream of Mushroom Soup (10.5 oz),5,1.49,0
+521,Chicken Noodle Soup (10.5 oz),5,1.49,0
+522,Boxed Macaroni and Cheese (7.25 oz),5,1.29,0
+523,Almonds (8 oz),5,4.99,0
+524,Sliced Almonds (6 oz),5,3.99,0
+525,Walnuts (8 oz),5,4.99,0
+526,Pecans (8 oz),5,6.49,0
+527,Cashews (8 oz),5,5.49,0
+528,Shelled Pistachios (6 oz),5,6.99,0
+529,Pine Nuts (4 oz),5,8.99,1
+530,Roasted Peanuts (16 oz),5,3.49,0
+531,Hazelnuts (8 oz),5,7.49,1
+532,Macadamia Nuts (6 oz),5,8.49,1
+533,Pumpkin Seeds (8 oz),5,3.99,0
+534,Sunflower Seeds (8 oz),5,2.49,0
+535,Chia Seeds (12 oz),5,5.99,0
+536,Ground Flaxseed (16 oz),5,4.49,0
+537,Hemp Hearts (8 oz),5,7.99,1
+538,Raisins (12 oz),5,3.29,0
+539,Golden Raisins (12 oz),5,3.79,0
+540,Dried Cranberries (6 oz),5,2.99,0
+541,Dried Apricots (6 oz),5,4.49,0
+542,Medjool Dates (12 oz),5,6.99,0
+543,Dried Figs (7 oz),5,4.99,0
+544,Prunes (8 oz),5,3.99,0
+545,Dried Mango (6 oz),5,4.49,0
+546,Unsweetened Coconut Flakes (7 oz),5,3.49,0
+547,Dried Porcini Mushrooms (1 oz),5,6.99,1
+548,Crunchy Peanut Butter (16 oz),5,3.49,0
+549,Almond Butter (12 oz),5,7.49,0
+550,Tahini (16 oz),5,6.99,0
+551,Chocolate Hazelnut Spread (13 oz),5,4.49,0
+552,Strawberry Jam (18 oz),5,3.49,0
+553,Grape Jelly (18 oz),5,2.49,0
+554,Orange Marmalade (13 oz),5,3.99,0
+555,Apricot Preserves (12 oz),5,3.99,0
+556,Fig Jam (8.5 oz),5,5.99,1
+557,Lemon Curd (10 oz),5,5.49,1
+558,Honey (12 oz),5,5.49,0
+559,Raw Wildflower Honey (16 oz),5,9.99,1
+560,Pure Maple Syrup (12 oz),5,8.99,0
+561,Pancake Syrup (24 oz),5,3.49,0
+562,Agave Nectar (11.75 oz),5,4.49,0
+563,Frozen Peas (12 oz),6,1.79,0
+564,Frozen Corn (12 oz),6,1.79,0
+565,Frozen Broccoli Florets (12 oz),6,2.29,0
+566,Frozen Mixed Vegetables (12 oz),6,1.79,0
+567,Frozen Spinach (10 oz),6,1.69,0
+568,Frozen Green Beans (12 oz),6,1.99,0
+569,Frozen Edamame (12 oz),6,2.49,0
+570,Frozen Stir-Fry Vegetables (16 oz),6,2.99,0
+571,Frozen Cauliflower Rice (12 oz),6,2.99,0
+572,Frozen Pearl Onions (14.4 oz),6,3.49,1
+573,Frozen Artichoke Hearts (12 oz),6,3.99,1
+574,Frozen Strawberries (16 oz),6,3.99,0
+575,Frozen Blueberries (16 oz),6,4.49,0
+576,Frozen Mixed Berries (16 oz),6,4.49,0
+577,Frozen Mango Chunks (16 oz),6,3.99,0
+578,Frozen Pineapple Chunks (16 oz),6,3.49,0
+579,Frozen Dark Sweet Cherries (16 oz),6,4.99,0
+580,Frozen Acai Packs (4 ct),6,5.99,1
+581,Frozen French Fries (32 oz),6,3.49,0
+582,Frozen Tater Tots (32 oz),6,3.49,0
+583,Frozen Hash Browns (30 oz),6,3.29,0
+584,Frozen Sweet Potato Fries (20 oz),6,3.99,0
+585,Frozen Puff Pastry (17.3 oz),6,5.49,0
+586,Frozen Phyllo Dough (16 oz),6,4.99,1
+587,Frozen Pie Crusts (2 ct),6,3.99,0
+588,Frozen Waffles (10 ct),6,2.99,0
+589,Frozen Garlic Bread (16 oz),6,3.99,0
+590,Frozen Raw Shrimp (2 lb),6,15.99,0
+591,Frozen Salmon Fillets (2 lb),6,15.99,0
+592,Frozen Cod Fillets (1 lb),6,8.99,0
+593,Frozen Fish Sticks (24 oz),6,6.99,0
+594,Frozen Chicken Nuggets (32 oz),6,8.99,0
+595,Frozen Meatballs (26 oz),6,7.99,0
+596,Frozen Turkey Burgers (2 lb),6,9.99,0
+597,Frozen Veggie Burgers (4 ct),6,4.99,0
+598,Frozen Potstickers (24 oz),6,7.99,0
+599,Frozen Soup Dumplings (6 ct),6,6.99,1
+600,Frozen Cheese Ravioli (25 oz),6,5.99,0
+601,Frozen Lasagna (38 oz),6,9.99,0
+602,Frozen Burritos (8 ct),6,7.99,0
+603,Frozen Egg Rolls (8 ct),6,5.49,0
+604,Frozen Spanakopita (12 ct),6,6.99,1
+605,Mochi Ice Cream (6 ct),6,5.49,1
+606,Chocolate Ice Cream (1.5 qt),6,4.99,0
+607,Mint Chocolate Chip Ice Cream (1.5 qt),6,4.99,0
+608,Mango Sorbet (1 pint),6,4.49,0
+609,Lemon Sorbet (1 pint),6,4.49,0
+610,Pistachio Gelato (1 pint),6,6.49,1
+611,Frozen Yogurt Bars (6 ct),6,4.49,0
+612,Ice Cream Sandwiches (12 ct),6,5.49,0
+613,Fruit Popsicles (12 ct),6,4.99,0
+614,Frozen Whipped Topping (8 oz),6,2.49,0
+615,Frozen Apple Pie (37 oz),6,7.99,0
+616,Bagged Ice (10 lb),6,2.99,0
+617,Frozen Okra (12 oz),6,2.29,0
+618,Frozen Brussels Sprouts (12 oz),6,2.49,0
+619,Frozen Pierogies (12 ct),6,3.99,0
+620,Frozen Chicken Pot Pie (10 oz),6,3.49,0
+621,Yellow Mustard (14 oz),7,1.49,0
+622,Dijon Mustard (8 oz),7,2.99,0
+623,Whole Grain Mustard (8 oz),7,3.49,0
+624,Spicy Brown Mustard (12 oz),7,2.29,0
+625,Honey Mustard (12 oz),7,2.49,0
+626,Barbecue Sauce (18 oz),7,2.99,0
+627,Louisiana Hot Sauce (6 oz),7,1.99,0
+628,Sriracha (17 oz),7,4.49,0
+629,Chili Garlic Sauce (8 oz),7,3.49,0
+630,Buffalo Wing Sauce (12 oz),7,3.49,0
+631,Worcestershire Sauce (10 oz),7,2.99,0
+632,Soy Sauce (15 oz),7,2.99,0
+633,Low-Sodium Soy Sauce (15 oz),7,3.19,0
+634,Tamari (10 oz),7,4.49,0
+635,Teriyaki Sauce (10 oz),7,3.29,0
+636,Hoisin Sauce (8.5 oz),7,3.29,0
+637,Oyster Sauce (9 oz),7,3.49,0
+638,Fish Sauce (6.76 oz),7,3.49,0
+639,Ponzu (10 oz),7,4.99,1
+640,Sweet Chili Sauce (10 oz),7,3.29,0
+641,Marinara Sauce (24 oz),7,3.49,0
+642,Premium Marinara Sauce (24 oz),7,8.99,1
+643,Vodka Sauce (24 oz),7,4.49,0
+644,Alfredo Sauce (15 oz),7,3.49,0
+645,Arrabbiata Sauce (24 oz),7,4.49,0
+646,Pizza Sauce (14 oz),7,2.49,0
+647,Red Enchilada Sauce (10 oz),7,2.29,0
+648,Salsa Verde (16 oz),7,3.49,0
+649,Chunky Salsa (16 oz),7,3.29,0
+650,Fresh Pico de Gallo (16 oz),7,4.49,0
+651,Guacamole (8 oz),7,4.99,0
+652,Hummus (10 oz),7,3.99,0
+653,Tzatziki (12 oz),7,4.49,0
+654,Baba Ganoush (10 oz),7,4.99,1
+655,Ranch Dressing (16 oz),7,3.49,0
+656,Caesar Dressing (12 oz),7,3.79,0
+657,Balsamic Vinaigrette (12 oz),7,3.49,0
+658,Blue Cheese Dressing (12 oz),7,3.49,0
+659,Italian Dressing (16 oz),7,2.99,0
+660,Thousand Island Dressing (16 oz),7,2.99,0
+661,Green Goddess Dressing (12 oz),7,4.99,1
+662,Sesame Ginger Dressing (12 oz),7,3.79,0
+663,Tartar Sauce (12 oz),7,2.49,0
+664,Cocktail Sauce (12 oz),7,2.79,0
+665,Prepared Horseradish (8 oz),7,2.99,0
+666,Steak Sauce (10 oz),7,3.99,0
+667,Chimichurri (8 oz),7,5.99,1
+668,Harissa Paste (10 oz),7,5.49,1
+669,Sun-Dried Tomato Pesto (6.7 oz),7,4.99,1
+670,Romesco Sauce (8 oz),7,6.49,1
+671,Garlic Aioli (8 oz),7,4.99,1
+672,Chipotle Mayo (12 oz),7,3.99,0
+673,Sweet Pickle Relish (10 oz),7,1.99,0
+674,Dill Pickle Spears (24 oz),7,3.49,0
+675,Bread and Butter Pickles (24 oz),7,3.49,0
+676,Pickled Jalapenos (12 oz),7,1.99,0
+677,Pickled Red Onions (8 oz),7,4.49,1
+678,Sauerkraut (16 oz),7,2.99,0
+679,Giardiniera (16 oz),7,3.99,0
+680,Pepperoncini (16 oz),7,2.99,0
+681,Chocolate Syrup (24 oz),7,2.99,0
+682,Caramel Sauce (12 oz),7,3.49,0
+683,Hot Fudge Sauce (11.75 oz),7,3.49,0
+684,Maraschino Cherries (10 oz),7,2.99,0
+685,Bacon Bits (3 oz),7,3.29,0
+686,Crispy Fried Onions (6 oz),7,3.49,0
+687,Truffle Hot Sauce (6 oz),7,9.99,1
+688,Mango Chutney (9 oz),7,4.49,1
+689,Cranberry Sauce (14 oz),7,1.99,0
+690,Mole Paste (8.25 oz),7,4.99,1
+691,Tikka Masala Simmer Sauce (15 oz),7,4.49,0
+692,Brown Gravy (12 oz Jar),7,2.49,0
+693,Peanut Sauce (8 oz),7,3.99,0
+694,Remoulade (8 oz),7,4.99,1
+695,Hot Honey (12 oz),7,7.99,1
+696,Green Hot Sauce (5 oz),7,2.49,0
+697,Korean BBQ Sauce (15 oz),7,4.49,0
+698,Queso Dip (15 oz),7,4.29,0
+699,Kosher Salt (3 lb),8,3.49,0
+700,Fine Sea Salt (26 oz),8,2.99,0
+701,Table Salt (26 oz),8,1.29,0
+702,Flaky Sea Salt (8.5 oz),8,6.99,1
+703,Himalayan Pink Salt (16 oz),8,4.49,0
+704,Smoked Sea Salt (4 oz),8,5.99,1
+705,Truffle Salt (3.5 oz),8,11.99,1
+706,Black Peppercorns (4 oz),8,4.99,0
+707,Ground Black Pepper (4 oz),8,3.99,0
+708,White Pepper (2 oz),8,4.49,0
+709,Pink Peppercorns (1 oz),8,6.49,1
+710,Sichuan Peppercorns (1 oz),8,5.49,1
+711,Red Pepper Flakes (1.5 oz),8,2.99,0
+712,Cayenne Pepper (1.75 oz),8,2.99,0
+713,Paprika (2.5 oz),8,2.79,0
+714,Smoked Paprika (2 oz),8,3.99,0
+715,Chili Powder (2.5 oz),8,2.79,0
+716,Ancho Chile Powder (2 oz),8,4.99,1
+717,Chipotle Chile Powder (2 oz),8,4.49,0
+718,Aleppo Pepper (1.5 oz),8,6.49,1
+719,Urfa Biber (1.5 oz),8,6.99,1
+720,Gochugaru (3 oz),8,5.99,1
+721,Dried Ancho Chiles (2 oz),8,3.99,0
+722,Dried Guajillo Chiles (2 oz),8,3.49,0
+723,Dried Arbol Chiles (1 oz),8,2.99,0
+724,Ground Cumin (2 oz),8,3.49,0
+725,Cumin Seeds (2 oz),8,3.49,0
+726,Ground Coriander (1.5 oz),8,3.49,0
+727,Coriander Seeds (1.25 oz),8,3.29,0
+728,Ground Turmeric (2 oz),8,3.79,0
+729,Ground Ginger (1.5 oz),8,3.99,0
+730,Ground Cinnamon (2.4 oz),8,3.49,0
+731,Cinnamon Sticks (1 oz),8,4.29,0
+732,Ground Nutmeg (1.5 oz),8,4.49,0
+733,Whole Nutmeg (1.5 oz),8,5.49,1
+734,Ground Cloves (1 oz),8,4.99,0
+735,Whole Cloves (1 oz),8,4.79,0
+736,Ground Allspice (1.5 oz),8,4.29,0
+737,Ground Cardamom (1.5 oz),8,8.99,1
+738,Green Cardamom Pods (1 oz),8,7.99,1
+739,Star Anise (0.5 oz),8,4.49,1
+740,Ground Mace (1 oz),8,6.99,1
+741,Juniper Berries (1 oz),8,5.99,1
+742,Fennel Seeds (1.5 oz),8,3.49,0
+743,Mustard Seeds (2 oz),8,3.29,0
+744,Dry Mustard Powder (1.75 oz),8,3.49,0
+745,Celery Seed (1.5 oz),8,3.29,0
+746,Caraway Seeds (1.5 oz),8,3.49,0
+747,White Sesame Seeds (2 oz),8,2.99,0
+748,Toasted Sesame Seeds (2 oz),8,3.29,0
+749,Black Sesame Seeds (2 oz),8,3.49,1
+750,Poppy Seeds (2 oz),8,3.49,0
+751,Nigella Seeds (2 oz),8,4.49,1
+752,Fenugreek Seeds (2 oz),8,3.99,1
+753,Dried Oregano (0.75 oz),8,2.79,0
+754,Mexican Oregano (0.75 oz),8,3.29,0
+755,Dried Basil (0.5 oz),8,2.79,0
+756,Dried Thyme (0.75 oz),8,2.99,0
+757,Dried Rosemary (1 oz),8,2.99,0
+758,Rubbed Sage (0.5 oz),8,3.29,0
+759,Dried Dill Weed (0.5 oz),8,3.29,0
+760,Dried Parsley Flakes (0.5 oz),8,2.49,0
+761,Dried Tarragon (0.5 oz),8,3.99,0
+762,Dried Marjoram (0.5 oz),8,3.49,0
+763,Dried Chives (0.25 oz),8,3.49,0
+764,Bay Leaves (0.12 oz),8,2.99,0
+765,Dried Lavender (0.5 oz),8,5.99,1
+766,Herbes de Provence (0.75 oz),8,5.49,1
+767,Italian Seasoning (0.75 oz),8,2.99,0
+768,Garlic Powder (3 oz),8,3.29,0
+769,Onion Powder (2.6 oz),8,3.29,0
+770,Minced Dried Onion (2 oz),8,3.29,0
+771,Garlic Salt (4 oz),8,2.79,0
+772,Celery Salt (4 oz),8,3.29,0
+773,Seasoned Salt (8 oz),8,3.29,0
+774,Lemon Pepper Seasoning (3 oz),8,2.99,0
+775,Cajun Seasoning (5 oz),8,3.49,0
+776,Seafood Seasoning (6 oz),8,4.49,0
+777,Taco Seasoning (1 oz Packet),8,0.99,0
+778,Fajita Seasoning (1 oz Packet),8,0.99,0
+779,Chili Lime Seasoning (2.5 oz),8,2.99,0
+780,Curry Powder (2 oz),8,3.99,0
+781,Madras Curry Powder (4 oz),8,5.49,1
+782,Garam Masala (2 oz),8,4.49,0
+783,Chinese Five Spice (1.75 oz),8,4.29,0
+784,Za'atar (2 oz),8,5.49,1
+785,Sumac (2 oz),8,5.49,1
+786,Ras el Hanout (1.5 oz),8,6.49,1
+787,Berbere (2 oz),8,6.49,1
+788,Shichimi Togarashi (0.5 oz),8,4.99,1
+789,Furikake (1.7 oz),8,4.49,1
+790,Everything Bagel Seasoning (2.3 oz),8,2.99,0
+791,Pumpkin Pie Spice (1.5 oz),8,3.99,0
+792,Poultry Seasoning (1 oz),8,3.29,0
+793,Steak Seasoning (6 oz),8,4.49,0
+794,Jerk Seasoning (3 oz),8,4.49,1
+795,Adobo Seasoning (8 oz),8,2.99,0
+796,Sazon Seasoning (1.41 oz),8,1.99,0
+797,Saffron Threads (0.06 oz),8,12.99,1
+798,Asafoetida (1.75 oz),8,4.99,1
+799,Amchur Mango Powder (3.5 oz),8,3.99,1
+800,Black Garlic (3 oz),8,6.99,1
+801,Nutritional Yeast (5 oz),8,5.49,0
+802,MSG Seasoning (4 oz),8,2.99,0
+803,All-Purpose Flour (5 lb),9,3.49,0
+804,Bread Flour (5 lb),9,4.99,0
+805,Whole Wheat Flour (5 lb),9,4.49,0
+806,Cake Flour (2 lb),9,4.29,0
+807,Self-Rising Flour (5 lb),9,3.99,0
+808,Almond Flour (16 oz),9,9.99,0
+809,Coconut Flour (16 oz),9,5.99,0
+810,Gluten-Free Flour Blend (32 oz),9,6.99,0
+811,Semolina Flour (24 oz),9,4.99,1
+812,Tipo 00 Flour (2.2 lb),9,5.99,1
+813,Yellow Cornmeal (24 oz),9,2.99,0
+814,Cornstarch (16 oz),9,2.29,0
+815,Masa Harina (4.4 lb),9,4.49,0
+816,Granulated Sugar (4 lb),9,3.49,0
+817,Light Brown Sugar (2 lb),9,2.79,0
+818,Dark Brown Sugar (2 lb),9,2.79,0
+819,Powdered Sugar (2 lb),9,2.79,0
+820,Turbinado Sugar (24 oz),9,4.49,0
+821,Coconut Sugar (16 oz),9,5.49,1
+822,Baking Soda (16 oz),9,1.29,0
+823,Baking Powder (8.1 oz),9,2.79,0
+824,Active Dry Yeast (3 ct),9,1.99,0
+825,Instant Yeast (4 oz),9,4.49,0
+826,Pure Vanilla Extract (2 oz),9,8.99,0
+827,Almond Extract (1 oz),9,4.49,0
+828,Peppermint Extract (1 oz),9,4.49,0
+829,Vanilla Bean Paste (2 oz),9,12.99,1
+830,Whole Vanilla Beans (2 ct),9,12.99,1
+831,Semisweet Chocolate Chips (12 oz),9,3.99,0
+832,Milk Chocolate Chips (11.5 oz),9,3.99,0
+833,Dark Chocolate Chips (10 oz),9,4.29,0
+834,White Chocolate Chips (11 oz),9,3.99,0
+835,Butterscotch Chips (11 oz),9,3.49,0
+836,Bittersweet Baking Chocolate (4 oz),9,3.49,0
+837,Unsweetened Cocoa Powder (8 oz),9,3.99,0
+838,Dutch-Process Cocoa (8 oz),9,6.49,1
+839,Espresso Powder (2 oz),9,7.49,1
+840,Matcha Powder (1 oz),9,9.99,1
+841,Sweetened Condensed Milk (14 oz),9,2.49,0
+842,Evaporated Milk (12 oz),9,1.49,0
+843,Sweetened Shredded Coconut (14 oz),9,3.49,0
+844,Mini Marshmallows (10 oz),9,1.99,0
+845,Rainbow Sprinkles (3 oz),9,2.49,0
+846,Gel Food Coloring (4 ct),9,5.99,0
+847,Unflavored Gelatin (4 ct),9,2.49,0
+848,Cream of Tartar (1.5 oz),9,4.49,0
+849,Light Corn Syrup (16 oz),9,3.49,0
+850,Molasses (12 oz),9,3.99,0
+851,Graham Cracker Crumbs (13.5 oz),9,3.49,0
+852,Refrigerated Pie Crust (2 ct),9,3.49,0
+853,Vanilla Cake Mix (15.25 oz),9,1.99,0
+854,Chocolate Cake Mix (15.25 oz),9,1.99,0
+855,Brownie Mix (18 oz),9,2.49,0
+856,Vanilla Frosting (16 oz),9,2.29,0
+857,Chocolate Frosting (16 oz),9,2.29,0
+858,Instant Vanilla Pudding (3.4 oz),9,1.49,0
+859,Instant Chocolate Pudding (3.9 oz),9,1.49,0
+860,Toffee Bits (8 oz),9,3.29,0
+861,Caramel Bits (11 oz),9,3.49,0
+862,Candied Ginger (4 oz),9,4.49,1
+863,Almond Paste (7 oz),9,6.99,1
+864,Meringue Powder (8 oz),9,7.99,1
+865,Chocolate Wafer Cookies (9 oz),9,4.49,0
+866,Ladyfingers (7 oz),9,4.49,1
+867,Fruit Pectin (1.75 oz),9,2.99,0
+868,Gochujang (17.6 oz),10,6.49,0
+869,Kimchi (16 oz),10,5.99,0
+870,White Miso Paste (14 oz),10,5.99,0
+871,Red Miso Paste (14 oz),10,5.99,1
+872,Mirin (10 oz),10,4.49,0
+873,Cooking Sake (25 oz),10,6.99,1
+874,Shaoxing Wine (25 oz),10,4.99,1
+875,Chinkiang Black Vinegar (18 oz),10,3.99,1
+876,Doubanjiang Chili Bean Paste (8 oz),10,4.49,1
+877,Chili Crisp (7.4 oz),10,5.49,0
+878,Black Bean Garlic Sauce (8 oz),10,3.49,0
+879,Sambal Oelek (8 oz),10,3.49,0
+880,Thai Red Curry Paste (4 oz),10,3.49,0
+881,Thai Green Curry Paste (4 oz),10,3.49,0
+882,Massaman Curry Paste (4 oz),10,3.99,1
+883,Tamarind Paste (8 oz),10,3.99,1
+884,Palm Sugar (8 oz),10,3.49,1
+885,Coconut Aminos (8 oz),10,5.99,0
+886,Pad Thai Rice Noodles (14 oz),10,3.49,0
+887,Rice Vermicelli (8 oz),10,2.49,0
+888,Udon Noodles (3 ct),10,3.99,0
+889,Soba Noodles (8 oz),10,3.99,0
+890,Fresh Ramen Noodles (2 ct),10,3.99,0
+891,Sweet Potato Glass Noodles (12 oz),10,4.49,1
+892,Lo Mein Noodles (16 oz),10,3.29,0
+893,Wonton Wrappers (12 oz),10,2.99,0
+894,Dumpling Wrappers (14 oz),10,3.29,0
+895,Rice Paper Wrappers (12 oz),10,3.49,0
+896,Korean Rice Cakes (1 lb),10,4.99,1
+897,Nori Sheets (10 ct),10,4.49,0
+898,Kombu (2 oz),10,5.99,1
+899,Wakame Seaweed (1 oz),10,4.49,1
+900,Bonito Flakes (1 oz),10,6.99,1
+901,Dashi Granules (1.76 oz),10,4.99,1
+902,Japanese Mayonnaise (17 oz),10,6.49,0
+903,Unagi Sauce (8 oz),10,4.49,1
+904,Pickled Sushi Ginger (6 oz),10,3.49,0
+905,Wasabi Paste (1.5 oz),10,2.99,0
+906,Fried Shallots (3.5 oz),10,3.49,1
+907,Mango Pickle (10 oz),10,4.49,1
+908,Papadums (7 oz),10,3.49,1
+909,Chana Dal (2 lb),10,4.99,1
+910,Toor Dal (2 lb),10,5.49,1
+911,Fresh Curry Leaves (0.5 oz),10,2.49,1
+912,Canned Hominy (29 oz),10,2.49,0
+913,Crema Mexicana (15 oz),10,3.99,0
+914,Achiote Paste (3.5 oz),10,2.49,1
+915,Salsa Macha (8 oz),10,6.99,1
+916,Dulce de Leche (13.4 oz),10,4.49,0
+917,Guava Paste (14 oz),10,3.99,1
+918,Young Green Jackfruit (20 oz),10,3.49,1
+919,Pomegranate Molasses (10 oz),10,5.49,1
+920,Preserved Lemons (8 oz),10,7.99,1
+921,Rose Water (10 oz),10,3.99,1
+922,Orange Blossom Water (10 oz),10,3.99,1
+923,Stuffed Grape Leaves (16 oz),10,5.49,1
+924,Labneh (8 oz),10,5.99,1
+925,Halva (8 oz),10,5.49,1
+926,Calabrian Chili Paste (6.7 oz),10,7.99,1
+927,Anchovy Paste (1.6 oz),10,3.49,0
+928,Orange Juice (52 oz),11,4.49,0
+929,Apple Juice (64 oz),11,3.49,0
+930,Cranberry Juice Cocktail (64 oz),11,3.49,0
+931,Pineapple Juice (46 oz),11,2.99,0
+932,Tomato Juice (46 oz),11,3.29,0
+933,Pomegranate Juice (16 oz),11,4.49,1
+934,Lemonade (52 oz),11,2.99,0
+935,Lemon Juice (15 oz),11,2.99,0
+936,Lime Juice (15 oz),11,2.99,0
+937,Coconut Water (33.8 oz),11,4.49,0
+938,Sparkling Water (12 ct),11,4.99,0
+939,Spring Water (24 ct),11,4.99,0
+940,Club Soda (1 L),11,1.29,0
+941,Tonic Water (1 L),11,1.79,0
+942,Ginger Ale (12 ct),11,6.49,0
+943,Ginger Beer (4 ct),11,5.99,1
+944,Cola (12 ct),11,7.49,0
+945,Iced Tea (64 oz),11,2.99,0
+946,Sports Drink (32 oz),11,1.99,0
+947,Kombucha (16 oz),11,3.49,1
+948,Ground Coffee (12 oz),11,8.99,0
+949,Whole Bean Coffee (12 oz),11,10.99,0
+950,Espresso Beans (12 oz),11,12.99,1
+951,Instant Coffee (8 oz),11,7.49,0
+952,Cold Brew Coffee (48 oz),11,5.99,0
+953,Black Tea Bags (100 ct),11,4.99,0
+954,Green Tea Bags (40 ct),11,3.99,0
+955,Chamomile Tea (20 ct),11,3.49,0
+956,Earl Grey Tea (20 ct),11,3.99,0
+957,Chai Tea Concentrate (32 oz),11,4.99,0
+958,Hot Cocoa Mix (8 ct),11,3.29,0
+959,Oat Milk Barista Blend (32 oz),11,4.99,1
+960,Dry White Wine (750 ml),11,9.99,0
+961,Dry Red Wine (750 ml),11,10.99,0
+962,Dry Sherry (750 ml),11,12.99,1
+963,Lager Beer (6 ct),11,8.99,0
+964,Stout Beer (4 ct),11,9.99,1
+965,Tortilla Chips (13 oz),12,3.99,0
+966,Kettle Potato Chips (8 oz),12,3.99,0
+967,Pita Chips (7.3 oz),12,3.99,0
+968,Pretzel Twists (16 oz),12,3.29,0
+969,Popcorn Kernels (30 oz),12,3.49,0
+970,Microwave Popcorn (3 ct),12,3.29,0
+971,Trail Mix (10 oz),12,4.99,0
+972,Mixed Nuts (10 oz),12,6.99,0
+973,Granola Bars (6 ct),12,3.99,0
+974,Protein Bars (5 ct),12,7.99,0
+975,Beef Jerky (3.25 oz),12,6.99,0
+976,Rice Crackers (3.5 oz),12,2.99,0
+977,Seaweed Snacks (6 ct),12,4.49,0
+978,Plantain Chips (5 oz),12,2.99,0
+979,Veggie Straws (7 oz),12,3.49,0
+980,Cheese Puffs (8 oz),12,3.49,0
+981,Pork Rinds (3.5 oz),12,2.99,0
+982,Wasabi Peas (8 oz),12,3.49,1
+983,Chocolate Chip Cookies (13 oz),12,3.99,0
+984,Chocolate Sandwich Cookies (14 oz),12,3.99,0
+985,Butter Shortbread Cookies (10 oz),12,4.99,1
+986,Almond Biscotti (6 oz),12,4.99,1
+987,Stroopwafels (8 ct),12,4.99,1
+988,Fig Bars (10 oz),12,3.29,0
+989,Animal Crackers (13 oz),12,2.99,0
+990,Crispy Rice Treats (8 ct),12,3.29,0
+991,Dark Chocolate Bar (3.5 oz),12,3.49,0
+992,Milk Chocolate Bar (3.5 oz),12,2.49,0
+993,Dark Chocolate Almonds (8 oz),12,5.99,0
+994,Sea Salt Caramels (6 oz),12,6.99,1
+995,Gummy Bears (12 oz),12,3.49,0
+996,Red Licorice (16 oz),12,2.99,0
+997,Jumbo Marshmallows (12 oz),12,2.49,0
+998,Fruit Snacks (10 ct),12,3.99,0
+999,Applesauce Cups (6 ct),12,3.29,0
+1000,Mandarin Orange Fruit Cups (4 ct),12,3.29,0

@@ -44,8 +44,13 @@ class Recipe(Base):
 
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str]
+    description: Mapped[str]
+    # One step per line.
+    steps: Mapped[str]
 
-    ingredients: Mapped[list["InRecipe"]] = relationship(back_populates="recipe")
+    ingredients: Mapped[list["InRecipe"]] = relationship(
+        back_populates="recipe", order_by="InRecipe.position"
+    )
 
 
 class InRecipe(Base):
@@ -53,6 +58,11 @@ class InRecipe(Base):
 
     product_id: Mapped[int] = mapped_column(ForeignKey("products.id"), primary_key=True)
     recipe_id: Mapped[int] = mapped_column(ForeignKey("recipes.id"), primary_key=True)
+    # Where the ingredient appears in the recipe's list (1, 2, 3, ...).
+    position: Mapped[int]
+    # How much the cook uses, for display, e.g. "3 cloves".
+    measurement: Mapped[str]
+    # How many of the store's product to buy (pounds for "per lb" products).
     quantity: Mapped[float]
 
     product: Mapped["Product"] = relationship(back_populates="recipe_links")
